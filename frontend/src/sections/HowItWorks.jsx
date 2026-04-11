@@ -92,7 +92,7 @@ export default function HowItWorks() {
     <section id="how" className="relative z-10 overflow-hidden" ref={ref}>
       {/* Analysis Pipeline */}
       <div className="section-pad" style={{ paddingBottom: '100px' }}>
-        <div className="mx-auto max-w-6xl px-4 lg:px-0" style={{ pointerEvents: 'auto' }}>
+        <div style={{ pointerEvents: 'auto' }}>
           <Reveal className="text-center mb-24">
             <h2 style={{ fontSize: 'clamp(32px, 5vw, 56px)', fontWeight: 800, color: '#fff', letterSpacing: '-0.02em', marginBottom: '20px' }}>
               The Analysis Pipeline
@@ -155,7 +155,7 @@ export default function HowItWorks() {
 
       {/* Precision Instruments */}
       <div className="section-pad" style={{ paddingTop: '60px' }}>
-        <div className="mx-auto max-w-6xl" style={{ pointerEvents: 'auto' }}>
+        <div style={{ pointerEvents: 'auto' }}>
           <Reveal className="mb-12">
             <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'flex-start', flexWrap: 'wrap', gap: '16px' }}>
               <div>

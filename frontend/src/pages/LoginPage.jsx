@@ -13,9 +13,9 @@ export default function LoginPage() {
     <>
       <section
         className="relative min-h-screen flex items-center overflow-hidden"
-        style={{ paddingTop: '100px', paddingBottom: '60px' }}
+        style={{ paddingTop: '100px', paddingBottom: '60px', width: '100%', maxWidth: '100vw' }}
       >
-        <div className="relative z-10 w-full max-w-7xl mx-auto px-6 lg:px-12">
+        <div className="relative z-10 w-full" style={{ paddingLeft: 'clamp(24px, 4vw, 48px)', paddingRight: 'clamp(24px, 4vw, 48px)' }}>
           <div className="flex flex-col lg:flex-row items-center justify-between gap-16 lg:gap-24">
             {/* Left Side — Branding (centered vertically & text centered on mobile, left on desktop) */}
             <motion.div

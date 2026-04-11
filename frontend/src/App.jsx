@@ -28,7 +28,7 @@ function App() {
       </AnimatePresence>
 
       {!loading && (
-        <div className="relative min-h-screen" style={{ background: '#0a0a0f', color: '#ccccdd' }}>
+        <div className="relative min-h-screen overflow-hidden" style={{ background: '#0a0a0f', color: '#ccccdd' }}>
           {/* Fullscreen 3D Earth — stays on all pages */}
           <EarthBackground />
           <StarField />

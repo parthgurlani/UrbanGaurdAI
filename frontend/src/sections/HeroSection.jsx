@@ -12,9 +12,9 @@ export default function HeroSection() {
     <section
       id="hero"
       className="relative min-h-screen flex items-center justify-center overflow-hidden"
-      style={{ paddingTop: '100px', paddingBottom: '80px' }}
+      style={{ paddingTop: '100px', paddingBottom: '80px', width: '100%', maxWidth: '100vw' }}
     >
-      <div className="relative z-10 w-full max-w-5xl mx-auto px-6 lg:px-12 text-center">
+      <div className="relative z-10 w-full text-center" style={{ paddingLeft: 'clamp(24px, 4vw, 48px)', paddingRight: 'clamp(24px, 4vw, 48px)' }}>
         {/* Status badge */}
         <motion.div
           {...fadeUp(0.2)}

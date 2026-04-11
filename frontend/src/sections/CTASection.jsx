@@ -7,7 +7,7 @@ export default function CTASection() {
 
   return (
     <section ref={ref} className="relative z-10 section-pad overflow-hidden">
-      <div className="mx-auto max-w-5xl px-4 lg:px-0" style={{ pointerEvents: 'auto' }}>
+      <div style={{ pointerEvents: 'auto' }}>
         <motion.div
           initial={{ opacity: 0, y: 40, scale: 0.98 }}
           animate={inView ? { opacity: 1, y: 0, scale: 1 } : {}}

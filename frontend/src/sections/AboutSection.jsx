@@ -36,7 +36,7 @@ function AnimatedCounter({ value, suffix = '', prefix = '' }) {
 export default function AboutSection() {
   return (
     <section id="about" className="relative z-10 section-pad overflow-hidden">
-      <div className="mx-auto max-w-6xl px-4 lg:px-0" style={{ pointerEvents: 'auto' }}>
+      <div style={{ pointerEvents: 'auto' }}>
         {/* Section Header */}
         <Reveal className="mb-24">
           <h2 style={{ fontSize: 'clamp(32px, 5vw, 56px)', fontWeight: 800, color: '#fff', letterSpacing: '-0.02em', lineHeight: 1.1, marginBottom: '24px' }}>

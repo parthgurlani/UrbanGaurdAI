@@ -78,7 +78,7 @@ export default function Navbar() {
         </Link>
 
         {/* Desktop Nav Links — properly centered with enhanced styling */}
-        <div className="hidden lg:flex" style={{ alignItems: 'center', gap: '36px', flex: 1, justifyContent: 'center', marginLeft: '40px', marginRight: '40px' }}>
+        <div className="hidden lg:flex" style={{ alignItems: 'center', gap: '36px', flex: 1, justifyContent: 'center' }}>
           {navLinks.map((link, idx) => {
             const isActive = link.to === location.pathname;
             return (
